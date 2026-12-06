@@ -12,7 +12,7 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 > **R-1234yf pressure calculations**
 
-1. P_1 = P_4 = P_sat(5˚C) = 3.37 bar
+1. P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5˚C) = 3.37 bar
 
 > **R-1234yf state table**
 
