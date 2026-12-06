@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Automobile Air-Conditioning System Redesign
+description: Reconfiguration of an automobile AC system from using R-134a to using R-1234yf.
 technologies:
   - SolidWorks
   - Machining
