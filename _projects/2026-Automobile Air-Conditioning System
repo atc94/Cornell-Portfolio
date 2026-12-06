@@ -5,7 +5,7 @@ description: Reconfiguration of an automobile AC system from using R-134a to usi
 technologies:
   - SolidWorks
   - Machining
-featured: false   # change to true to always show this project on your home page
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
