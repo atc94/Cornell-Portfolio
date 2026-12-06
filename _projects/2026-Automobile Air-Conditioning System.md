@@ -20,17 +20,17 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 3. Pressure ratio:
 > r<sub>p</sub> =  $$\frac{P_2}{P_1}$$ =  $$\frac{13.02\text{ bar}}{3.37\text{ bar}}$$ = 3.491
->
-> **R-1234yf state table**
+
+**R-1234yf state table**
 
 ajfdlkaj
 
-> **R-1234yf mass-flow, compressor-power, COP, condenser-heat-rejection, and compressor-
-> inlet-volume-flow calculations**
+**R-1234yf mass-flow, compressor-power, COP, condenser-heat-rejection, and compressor-inlet volume-flow calculations**
+
 akfjsl
 
-> **Comparison of R-134a and R-1234yf performance quantities**
+**Comparison of R-134a and R-1234yf performance quantities**
 askdjkfl
 
-> **Discussion of changes required to convert system**
+**Discussion of changes required to convert system**
 aksljfk
