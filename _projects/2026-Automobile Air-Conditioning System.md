@@ -7,13 +7,15 @@ technologies:
   - Machining
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+imagealt: Illustration of a classic diagram of components of an air-conditioning system
 ---
 
 > **R-1234yf pressure calculations**
-ajfldjkaj
+
+1. P_1 = P_4 = P_sat(5˚C) = 3.37 bar
 
 > **R-1234yf state table**
+
 ajfdlkaj
 
 > **R-1234yf mass-flow, compressor-power, COP, condenser-heat-rejection, and compressor-
