@@ -19,7 +19,8 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 > P<sub>2</sub> = P<sub>3</sub> = P<sub>sat</sub>(50˚C) = 13.02 bar
 
 3. Pressure ratio:
-> r<sub>p</sub> = (P<sub>2</sub>) / (P<sub>1</sub>) = ($13.02 bar) / (3.37 bar) = 3.491
+> r<sub>p</sub> = (P<sub>2</sub>) / (P<sub>1</sub>) = (13.02 bar) / (3.37 bar) = 3.491
+> $$\frac{a}{b}$$
 
 > **R-1234yf state table**
 
