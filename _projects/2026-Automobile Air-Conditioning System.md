@@ -12,7 +12,12 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 > **R-1234yf pressure calculations**
 
-1. P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5˚C) = 3.37 bar
+1. At evaporator temperature of 5˚C:
+    P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5˚C) = 3.37 bar
+
+2. 
+
+3. 
 
 > **R-1234yf state table**
 
