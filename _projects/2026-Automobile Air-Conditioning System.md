@@ -33,6 +33,7 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 2. Required refrigerant mass flow rate, using $\dot{Q}_e$ = 6.50 kW:
 > $\dot{Q}_e$ = ($\dot{m}$)(q<sub>e</sub>) --> $\dot{m}$ = $\dot{Q}_e$ / q_e = 6.50 kW / 96.67 kJ/kg = 0.06734 kg/s
+> Q-dot_e = (m-dot)(q_e) --> m-dot = Q-dot_e / q_e = 6.50 kW / 96.67 kJ/kg = 0.06734 kg/s
 
 **Comparison of R-134a and R-1234yf Performance Quantities**
 askdjkfl
