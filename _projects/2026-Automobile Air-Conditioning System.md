@@ -23,7 +23,7 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 **R-1234yf State Table**
 
-![R-1234yf State Table]({{ "/assets/images/thermo-portfolio-table-1.png" | relative_url }}){: .inline-image style="width:1000px"}
+![R-1234yf State Table]({{ "/assets/images/thermo-portfolio-table-1.png" | relative_url }}){: .inline-image style="width: 100%; max-width: 900px; height: auto;"}
 
 **Calculations for R-1234yf Performance Quantities**
 
