@@ -52,7 +52,7 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 Specific Comparisons from R-134a to R-1234yf:
 
 1. Percent change in refrigerant mass flow rate:
-> $$\frac{|0.06724 - 0.05031|}{0.05031}$$ = 0.3365 --> 33.65% increase
+> $$\frac{\left\lvert 0.06724 - 0.05031 \right\rvert}{0.05031}$$ = 0.3365 --> 33.65% increase
 
 2. Percent change in compressor inlet volumetric flow rate:
 > $\dot{V}_(1,124a)$ = 10.19 m<sup>3</sup>/hr $\cdot$ $$\frac{1\text{ hr}}{3600\text{ sec}}$$ = 0.002831 m<sup>3</sup>/s
@@ -62,7 +62,7 @@ Specific Comparisons from R-134a to R-1234yf:
 3. Change in compressor displacement to maintain same cooling capacity assuming no change in compressor speed nor volumetric efficiency:
 > $\dot{V}_1$ = ($\eta_V$)(V<sub>d</sub>)(N)
 > 
-> $$\frac{V_(d,yf)}{V_(d,134a)}}$$ = $$\frac{\dot{V}_(1,yf)}{\dot{V}_(1,134a)}$$ = $$\frac{0.003241}{0.00283}$$ = 1.145
+> $$\frac{V_(d,yf)}{V_(d,134a)}}$$ = $$\frac{\dot{V}_1,yf}{\dot{V}_1,134a}$$ = $$\frac{0.003241}{0.00283}$$ = 1.145
 > 
 > V<sub>(d,yf)</sub> = 1.145V<sub>(d,134a)</sub>
 
