@@ -81,7 +81,11 @@ Specific Comparisons from R-134a to R-1234yf:
 > $$\frac{\left\lvert 8.478 - 8.29 \right\rvert}{8.29}$$ = 0.0227 --> 2.27% increase
 
 7. Changes in operating pressure:
-> No changes
+> Original (R-124a): P<sub>1,o</sub> = P<sub>4,o</sub> = P<sub>sat,o</sub>(5˚C) = 3.626 bar
+> New (R-1234yf): P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5˚C) = 3.37 bar
+> 
+> Original (R-124a): P<sub>2,o</sub> = P<sub>3,o</sub> = P<sub>sat,o</sub>(50˚C) = 13.189 bar
+> New (R-1234yf): P<sub>2</sub> = P<sub>3</sub> = P<sub>sat</sub>(50˚C) = 13.02 bar
 
 **Discussion of changes required to convert system**
 > Based on the calculations for a new automobile air-conditioning system using R-1234yf in place of R-134a, it is observed from their respective COP values that the system using R-1234yf is less efficient than that using R-134a. In order to properly convert this system, the expansion valve would need to be able to accommodate for R-1234yf's higher mass flow rate of refrigerant. Additionally, the compressor would need to be adjusted to accommodate both R-1234yf's higher power required for the compressor and its higher volumetric flow rate into the compressor.
