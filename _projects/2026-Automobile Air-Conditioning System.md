@@ -66,7 +66,7 @@ Specific Comparisons from R-134a to R-1234yf:
 > V<sub>d,yf</sub> = 1.145V<sub>d,134a</sub>
 
 4. Percent change in compressor power:
-> $\dot{Q}_{c,o}$ = 1.79 kW
+> $\dot{W}_{c,o}$ = 1.79 kW
 > 
 > $$\frac{\left\lvert 1.9784 - 1.79 \right\rvert}{1.79}$$ = 0.1053 --> 10.53% increase
 
