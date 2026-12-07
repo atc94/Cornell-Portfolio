@@ -5,7 +5,7 @@ description: Reconfiguration of an automobile AC system from using R-134a to usi
 technologies:
   - Calculator
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/thermo-AC-diagram.jpeg
 imagealt: Illustration of a classic diagram of components of an air-conditioning system
 ---
 
