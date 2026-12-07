@@ -23,7 +23,7 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 **R-1234yf State Table**
 
-![R-1234yf State Table]({{ "/assets/images/thermo-portfolio-table-1.png" | relative_url }}){: .inline-image style="width:500px"}
+![R-1234yf State Table]({{ "/assets/images/thermo-portfolio-table-1.png" | relative_url }}){: .inline-image style="width:1000px"}
 
 **Calculations for R-1234yf Performance Quantities**
 
@@ -31,9 +31,7 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 > q<sub>e</sub> = h<sub>1</sub> - h<sub>4</sub> = 366.52 kJ/kg - 269.85 kJ/kg = 96.67 kJ/kg
 
 2. Required refrigerant mass flow rate, using $\dot{Q}_e$ = 6.50 kW:
-> $\dot{Q}_e$ = $\dot{m}$q<sub>e</sub> --> $\dot{m}$ = $$\frac{$\dot{Q}_e$}{q_e}$$ = $\dot{Q}_e$ / q_e = 6.50 kW / 96.67 kJ/kg = 0.06734 kg/s
-> Q&#775;<sub>e</sub> = (m&#775;)(q<sub>e</sub>)  
-> m&#775; = Q&#775;<sub>e</sub> / q<sub>e</sub>
+> $\dot{Q}_e$ = ($\dot{m}$)(q<sub>e</sub>) --> $\dot{m}$ = $$\frac{[$\dot{Q}_e$]}{[q<sub>e</sub>]}$$ = $\dot{Q}_e$ / q_e = 6.50 kW / 96.67 kJ/kg = 0.06734 kg/s
 
 **Comparison of R-134a and R-1234yf Performance Quantities**
 askdjkfl
