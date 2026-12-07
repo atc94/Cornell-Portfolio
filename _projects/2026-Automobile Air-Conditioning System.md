@@ -24,11 +24,13 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 **R-1234yf State Table**
 
-image: /assets/images/spaceship-design.jpg
+--
+image: /assets/images/thermo-portfolio-table-1.png
+--
 
 **Calculations for R-1234yf Performance Quantities**
 
-1. Refrigeration effect
+1. Refrigeration effect:
 > q<sub>e</sub> = h<sub>1</sub> - h<sub>4</sub> = 366.52 kJ/kg - 269.85 kJ/kg = 96.67 kJ/kg
 
 2. Required refrigerant mass flow rate, using $\dot{Q}_e$ = 6.50 kW:
