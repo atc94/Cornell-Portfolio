@@ -10,7 +10,7 @@ image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a classic diagram of components of an air-conditioning system
 ---
 
-> **R-1234yf pressure calculations**
+> **R-1234yf Pressure Calculations**
 
 1. At evaporator temperature of 5˚C:
 > P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5˚C) = 3.37 bar
@@ -21,15 +21,15 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 3. Pressure ratio:
 > r<sub>p</sub> =  $$\frac{P_2}{P_1}$$ =  $$\frac{13.02\text{ bar}}{3.37\text{ bar}}$$ = 3.491
 
-**R-1234yf state table**
+**R-1234yf State Tables and Calculations**
 
 ajfdlkaj
 
-**R-1234yf mass-flow, compressor-power, COP, condenser-heat-rejection, and compressor-inlet volume-flow calculations**
+**Calculations for R-1234yf Performance Quantities**
 
 akfjsl
 
-**Comparison of R-134a and R-1234yf performance quantities**
+**Comparison of R-134a and R-1234yf Performance Quantities**
 askdjkfl
 
 **Discussion of changes required to convert system**
