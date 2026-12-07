@@ -13,15 +13,12 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 > **R-1234yf Pressure Calculations**
 
 1. At evaporator temperature of 5˚C:
-
 > P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5˚C) = 3.37 bar
 
 2. At condenser temperature of 50˚C:
-
 > P<sub>2</sub> = P<sub>3</sub> = P<sub>sat</sub>(50˚C) = 13.02 bar
 
 3. Pressure ratio: 
-
 > r<sub>p</sub> = $$\frac{P_2}{P_1}$$ = $$\frac{13.02\text{ bar}}{3.37\text{ bar}}$$ = 3.491
 
 **R-1234yf State Table**
@@ -31,31 +28,25 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 **Calculations for R-1234yf Performance Quantities**
 
 1. Refrigeration effect:
-
 > q<sub>e</sub> = h<sub>1</sub> - h<sub>4</sub> = 366.52 kJ/kg - 269.85 kJ/kg = 96.67 kJ/kg
 
 2. Required refrigerant mass flow rate, using $\dot{Q}_e$ = 6.50 kW:
-
 > $\dot{Q}_e$ = ($\dot{m}$)(q<sub>e</sub>) --> $\dot{m}$ = $$\frac{\dot{Q}_e}{q_e}$$ = $$\frac{6.50\text{ kW}}{96.67\text{ kJ/kg}}$$ = 0.06734 kg/s
 
 3. Compressor power:
-
 > $\dot{W}_c$ = ($\dot{m}$)(h<sub>2</sub> - h<sub>1</sub>) = 0.06724 kg/s (395.944 kJ/kg - 366.52 kJ/kg) = 1.9784 kW
 
 4. Cooling COP:
-
 > COP<sub>R</sub> = $$\frac{\dot{Q}_e}{\dot{W}_c}$$ = $$\frac{6.50\text{ kW}}{1.9784\text{ kW}}$$ = 3.285
 
 5. Condenser heat-rejection rate:
-
 > $\dot{Q}_c$ = $\dot{Q}_e$ + $\dot{W}_c$ = 6.50 kW + 1.9784 kW = 8.478 kW
 
 6. Compressor inlet volumetric flow rate
-
 > $\dot{V}_1$ = ($\dot{m}$)(v<sub>1</sub>) = (0.06724 kg/s)(0.0482 m<sup>3</sup>/kg) = 0.003241 m<sup>3</sup>/s
 
 **Comparison of R-134a and R-1234yf Performance Quantities**
-askdjkfl
+
 
 **Discussion of changes required to convert system**
 aksljfk
