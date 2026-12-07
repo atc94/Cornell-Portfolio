@@ -3,8 +3,7 @@ layout: project
 title: Automobile Air-Conditioning System Redesign
 description: Reconfiguration of an automobile AC system from using R-134a to using R-1234yf.
 technologies:
-  - SolidWorks
-  - Machining
+  - Calculator
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a classic diagram of components of an air-conditioning system
