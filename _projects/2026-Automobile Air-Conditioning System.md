@@ -57,7 +57,7 @@ Specific Comparisons from R-134a to R-1234yf:
 2. Percent change in compressor inlet volumetric flow rate:
 > $\dot{V}_1,124a$ = 10.19 m<sup>3</sup>/hr $\cdot$ $$\frac{1\text{ hr}}{3600\text{ sec}}$$ = 0.002831 m<sup>3</sup>/s
 > 
-> $$\frac{|0.003241 - 0.002831|}{0.002831}$$ = 0.14497 --> 14.50% increase
+> $$\frac{\left\lvert 0.003241 - 0.002831 \right\rvert}{0.002831}$$ = 0.14497 --> 14.50% increase
 
 3. Change in compressor displacement to maintain same cooling capacity assuming no change in compressor speed nor volumetric efficiency:
 > 
