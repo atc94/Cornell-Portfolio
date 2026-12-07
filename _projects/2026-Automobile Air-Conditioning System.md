@@ -64,9 +64,25 @@ Specific Comparisons from R-134a to R-1234yf:
 > 
 > $$\frac{V_{d,yf}}{V_{d,134a}}$$ = $$\frac{\dot{V}_{1,yf}}{\dot{V}_{1,134a}}$$ = $$\frac{0.003241}{0.00283}$$ = 1.145
 > 
-> V<sub>{d,yf}</sub> = 1.145V<sub>{d,134a}</sub>
+> V<sub>d,yf</sub> = 1.145V<sub>d,134a</sub>
 
+4. Percent change in compressor power:
+> $\dot{Q}_{c,o}$ = 1.79 kW
+> 
+> $$\frac{\left\lvert 1.9784 - 1.79 \right\rvert}{1.79}$$ = 0.1053 --> 10.53% increase
 
+5. Percent change in cooling COP:
+> COP<sub>R,o</sub> = 3.63
+>
+> $$\frac{\left\lvert 3.285 - 3.63 \right\rvert}{3.63}$$ = 0.0949 --> 9.49% decrease
+
+6. Percent change in condenser heat-rejection rate:
+> $\dot{Q}_{c,o}$ = 8.29 kW
+> 
+> $$\frac{\left\lvert 8.478 - 8.29 \right\rvert}{8.29}$$ = 0.0227 --> 2.27% increase
+
+7. Changes in operating pressure:
+> No changes
 
 **Discussion of changes required to convert system**
 aksljfk
