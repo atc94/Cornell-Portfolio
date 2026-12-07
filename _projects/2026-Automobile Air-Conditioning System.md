@@ -52,7 +52,7 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 6. Compressor inlet volumetric flow rate
 
-> $\dot{V}_1$ = ($\dot{m}$)(v<sub>1</sub>) = (0.06724 kg/s)(0.0482 m^3/kg) = 0.003241 m^3/s
+> $\dot{V}_1$ = ($\dot{m}$)(v<sub>1</sub>) = (0.06724 kg/s)(0.0482 m<sup>3</sup>/kg) = 0.003241 m<sup>3</sup>/s
 
 **Comparison of R-134a and R-1234yf Performance Quantities**
 askdjkfl
