@@ -27,11 +27,11 @@ ajfdlkaj
 
 **Calculations for R-1234yf Performance Quantities**
 
-1. Refrigeration effect, q<sub>e</sub> = h<sub>1</sub> - h<sub>4</sub>:
-> 366.52 kJ/kg - 269.85 kJ/kg = 96.67 kJ/kg
+1. Refrigeration effect
+> q<sub>e</sub> = h<sub>1</sub> - h<sub>4</sub> = 366.52 kJ/kg - 269.85 kJ/kg = 96.67 kJ/kg
 
 2. Required refrigerant mass flow rate, using $\dot{Q}_e$ = 6.50 kW:
-> $\dot{Q}_e$ = $\dot{m}$ q<sub>e</sub> = 
+> $\dot{Q}_e$ = ($\dot{m}$)(q<sub>e</sub>) --> $\dot{m}$ = $\dot{Q}_e$ / q_e = 6.50 kW / 96.67 kJ/kg = 0.06734 kg/s
 
 **Comparison of R-134a and R-1234yf Performance Quantities**
 askdjkfl
