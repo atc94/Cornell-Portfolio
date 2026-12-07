@@ -47,6 +47,22 @@ imagealt: Illustration of a classic diagram of components of an air-conditioning
 
 **Comparison of R-134a and R-1234yf Performance Quantities**
 
+![Baseline Comparison Table]({{ "/assets/images/thermo-portfolio-table-2.png" | relative_url }}){: .inline-image style="width: 100%; max-width: 900px; height: auto;"}
+
+Specific Comparisons from R-134a to R-1234yf:
+
+1. Percent change in refrigerant mass flow rate:
+> $$\frac{|0.06724 - 0.05031|}{0.05031}$$ = 0.3365 --> 33.65% increase
+
+2. Percent change in compressor inlet volumetric flow rate:
+> $\dot{V}_1,124a$ = 10.19 m<sup>3</sup>/hr $\cdot$ $$\frac{1\text{ hr}}{3600\text{ sec}}$$ = 0.002831 m<sup>3</sup>/s
+> 
+> $$\frac{|0.003241 - 0.002831|}{0.002831}$$ = 0.14497 --> 14.50% increase
+
+3. Change in compressor displacement to maintain same cooling capacity assuming no change in compressor speed nor volumetric efficiency:
+> 
+
+
 
 **Discussion of changes required to convert system**
 aksljfk
