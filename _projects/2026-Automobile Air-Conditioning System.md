@@ -82,9 +82,11 @@ Specific Comparisons from R-134a to R-1234yf:
 
 7. Changes in operating pressure:
 > Original (R-124a): P<sub>1,o</sub> = P<sub>4,o</sub> = P<sub>sat,o</sub>(5˚C) = 3.626 bar
+>
 > New (R-1234yf): P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5˚C) = 3.37 bar
 > 
 > Original (R-124a): P<sub>2,o</sub> = P<sub>3,o</sub> = P<sub>sat,o</sub>(50˚C) = 13.189 bar
+>
 > New (R-1234yf): P<sub>2</sub> = P<sub>3</sub> = P<sub>sat</sub>(50˚C) = 13.02 bar
 
 **Discussion of changes required to convert system**
