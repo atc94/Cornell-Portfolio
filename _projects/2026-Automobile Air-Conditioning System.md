@@ -84,4 +84,4 @@ Specific Comparisons from R-134a to R-1234yf:
 > No changes
 
 **Discussion of changes required to convert system**
-aksljfk
+> Based on the calculations for a new automobile air-conditioning system using R-1234yf in place of R-134a, it is observed from their respective COP values that the system using R-1234yf is less efficient than that using R-134a. In order to properly convert this system, the expansion valve would need to be able to accommodate for R-1234yf's higher mass flow rate of refrigerant. Additionally, the compressor would need to be adjusted to accommodate both R-1234yf's higher power required for the compressor and its higher volumetric flow rate into the compressor.
