@@ -11,7 +11,7 @@ imagealt: Illustration of diagram of proposed truss
 
 **Truss Diagramming**
 
-> 
+> ![Truss Diagram]({{ "/assets/images/Statics-Portfolio-Diagram-1.jpeg" | relative_url }}){: .inline-image style="width: 100%; max-width: 900px; height: auto;"}
 
 **Truss Force-Member Calculations and Analysis**
 
