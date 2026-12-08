@@ -9,4 +9,15 @@ image: /assets/images/thermo-AC-diagram.jpeg
 imagealt: Illustration of diagram of proposed truss
 ---
 
+**Truss Diagramming**
+
+> 
+
+**Truss Force-Member Calculations and Analysis**
+
+> 
+
+**Material Testing and Stress Calculations**
+
+> 
 
