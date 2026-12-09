@@ -9,6 +9,8 @@ image: /assets/images/statics-portfolio-truss-diagram.jpeg
 imagealt: Illustration of diagram of proposed truss
 ---
 
+NOTE: EVERYTHING HERE WILL CONTINUE TO BE UPDATED AND POLISHED OVER TIME
+
 **Truss Diagramming**
 
 > ![Truss Diagram]({{ "/assets/images/Statics-Portfolio-Diagram-1.jpeg" | relative_url }}){: .inline-image style="width: 100%; max-width: 900px; height: auto;"}
