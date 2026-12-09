@@ -36,3 +36,6 @@ Throughout the design process, many assumptions and conditions were made:
 
 > 
 
+**Material Testing and Deflection Calculations**
+
+> 
