@@ -38,10 +38,12 @@ Throughout the design process, many assumptions and conditions were made:
 > 
 > ($\sigma_{allowable}$) for the entire truss configuration. This value will then be used to form the factor of safety equation: $\eta$ = $$\frac{\sigma_y}{\sigma_{allowable}}$$
 
-**Material Testing and Stress Calculations**
+**Stress Calculations and Material Testing**
 
 > 
 
-**Material Testing and Deflection Calculations**
+**Deflection Calculations and Material Testing**
 
+> ![Deflection Calculations]({{ "/assets/images/statics-portfolio-deflection-calculations-1.jpeg" | relative_url }}){: .inline-image style="width: 100%; max-width: 900px; height: auto;"}
+>
 > 
