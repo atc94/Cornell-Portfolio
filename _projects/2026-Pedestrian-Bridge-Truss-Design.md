@@ -13,6 +13,21 @@ imagealt: Illustration of diagram of proposed truss
 
 > ![Truss Diagram]({{ "/assets/images/Statics-Portfolio-Diagram-1.jpeg" | relative_url }}){: .inline-image style="width: 100%; max-width: 900px; height: auto;"}
 
+**General Assumptions**
+
+Throughout the design process, many assumptions and conditions were made:
+1. Assuming no bending moment at the pins; the bending moment is negligible, only being applied at the bridge walkway
+
+2. Assuming shear produce by weight of the bridge itself is negligible
+
+3. Assuming deflection of the bridge can be modeled by just the bottom portion of the truss (this should produce a deflection much higher than expected as this scenario would lack the resistance to deflection by the truss configuration/supports)
+
+4. All members are cylindrical with diameter of d = 50 mm
+
+5. The beams connecting the two truss faces are assumed negligible in terms of mass and weight contributions
+
+6. The specific properties of the walkway are also neglected
+
 **Truss Force-Member Calculations and Analysis**
 
 > 
