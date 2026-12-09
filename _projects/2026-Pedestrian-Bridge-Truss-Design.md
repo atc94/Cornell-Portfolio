@@ -36,7 +36,7 @@ Throughout the design process, many assumptions and conditions were made:
 
 > Based on these calculations, members BF' and DH have the lowest amount of internal force of 0.25(P+w). This force is the limiting force that will be used to determine the allowable normal stress for the entire truss configuration.
 > 
-> ($\sigma_{allowable}$) for the entire truss configuration. This value will then be used to form the factor of safety equation: $\eta$ = $$\frac{$\sigma_y$}{$\sigma_{allowable}$}$$
+> ($\sigma_{allowable}$) for the entire truss configuration. This value will then be used to form the factor of safety equation: $\eta$ = $$\frac{\sigma_y}{\sigma_{allowable}}$$
 
 **Material Testing and Stress Calculations**
 
