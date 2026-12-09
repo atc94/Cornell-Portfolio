@@ -40,10 +40,29 @@ Throughout the design process, many assumptions and conditions were made:
 
 **Stress Calculations and Material Testing**
 
+> Symbolic Equations:
 > 
+
+> Material Testing:
+
+>  *Aluminium:*
+
+>  *Steel:*
+
+>  *Titanium:*
+
 
 **Deflection Calculations and Material Testing**
 
+> Symbolic Equations:
 > ![Deflection Calculations]({{ "/assets/images/statics-portfolio-deflection-calculations-1.jpeg" | relative_url }}){: .inline-image style="width: 100%; max-width: 900px; height: auto;"}
->
-> 
+
+> Material Testing:
+
+>  *Aluminium:*
+
+>  *Steel:*
+
+>  *Titanium:*
+
+
