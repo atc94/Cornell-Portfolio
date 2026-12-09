@@ -5,7 +5,7 @@ description: Designing a truss for a pedestrian bridge
 technologies:
   - Calculator
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/thermo-AC-diagram.jpeg
+image: /assets/images/statics-portfolio-truss-diagram.jpeg
 imagealt: Illustration of diagram of proposed truss
 ---
 
